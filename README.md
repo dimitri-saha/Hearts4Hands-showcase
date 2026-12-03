@@ -37,7 +37,19 @@ More detail: [docs/features.md](docs/features.md).
 
 ## Demo
 
-Screenshots are not included yet. See [docs/features.md](docs/features.md#screenshots) for the planned list.
+Taken from a local production build with no backend connected, so it shows the bundled starter content. Event photos of real people are blurred on purpose.
+
+![Home page](assets/home.jpg)
+
+| Stories | A story |
+|---|---|
+| ![Stories list with category filters and search](assets/stories.jpg) | ![A story page](assets/story.jpg) |
+
+| Sign-up with no backend connected | Mobile |
+|---|---|
+| ![Sign-up page showing the friendly "not switched on yet" state](assets/signup.jpg) | ![Home page on a phone](assets/home-mobile.jpg) |
+
+The sign-up shot shows what the site does when no database is configured: the page renders normally and explains that accounts aren't switched on yet, instead of failing.
 
 ## Architecture
 

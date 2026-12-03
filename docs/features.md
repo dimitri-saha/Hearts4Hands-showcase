@@ -64,12 +64,10 @@ Status labels: ✅ Implemented · 🚧 In progress · 🗺️ Planned
 
 ## Screenshots
 
-Not captured yet. Planned shots, taken from a local build with starter content so no real people appear:
+Public pages are in the [README](../README.md#demo). They were taken on 2026-12-03 from a local production build with no backend, and event photos of real people are blurred.
 
-- Home page hero
-- Stories list
-- A story page
-- Volunteer page
-- Account dashboard (test account)
-- Certificate PDF and verification page (test data)
-- Admin hour review (test data)
+Not captured yet, because they need a database with test data:
+
+- Account dashboard
+- Certificate PDF and verification page
+- Admin hour review
